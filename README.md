@@ -30,8 +30,7 @@ Computer Science student bridging **production AI engineering** and **product st
 | **Document Assistant (RAG & Summarization)** | Enabled users to query and summarize dense documents conversationally with low retrieval latency and multi-model routing. | `Python` `LangChain` `FAISS` `DistilBART` `Streamlit` | [Code](https://github.com/gracebirgita/DocumentAssistant.git) |
 | **WattSaver (AI Energy Forecaster)** | Forecasted household electricity bills with **95% accuracy** and delivered personalized consumption recommendations to cut costs. | `Python` `Flask` `Scikit-learn` `Chart.js` | [Code](https://github.com/gracebirgita/WattSaver.git) |
 | **AI Learning Assistant & Enablement** [non-commercial] | Designed a zero-setup workshop environment and benchmarked lightweight APIs to drive AI adoption among non-technical users. | `Python` `REST APIs` `Prompt Engineering` | [Code](https://github.com/gracebirgita/AI-learning-assistant.git) |
-| **Big 3 bank Forecasting** | Evaluated time-series and deep learning architectures to benchmark predictive accuracy on volatile market datasets. | `Python` `PyTorch` `TensorFlow` `Pandas` | [Code](https://github.com/gracebirgita/stockPrediction.git) |
-
+| **IDX Big-3 Bank Stock Forecasting (BBCA, BMRI, BBRI)** | Benchmarked time-series and deep learning architectures to evaluate equity price prediction accuracy on volatile Indonesian banking stocks. | `Python` `PyTorch` `TensorFlow` `Pandas` | [Code](https://github.com/gracebirgita/stockPrediction) |
 ---
 
 ## 🛠 Tech Stack
